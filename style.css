@@ -1,0 +1,468 @@
+*{
+    margin: 0;
+    padding: 0;
+    position: none;
+    z-index: 0;
+}
+
+
+body{
+    background-color: white;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    flex-direction: column;
+    gap: 50px;
+    box-shadow:     1px gray;
+    width: 750px;
+    margin: auto;
+}
+     /* nav section */
+     .navbar {
+      display: flex;
+      align-items: center;
+      background: white;
+      padding: 10px 20px;
+      border-radius: 40px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+      gap: 20px;
+    }
+
+    .navbar a {
+      text-decoration: none;
+      color: black;
+      font-size: 18px;
+    }
+
+    .navbar .icon {
+      font-size: 20px;
+      cursor: pointer;
+    }
+
+    .navbar .nav-but {
+      background-color: black;
+      color: white;
+      padding: 8px 16px;
+      border-radius: 20px;
+      font-weight: bold;
+      text-decoration: none;
+      transition: background 0.3s ease;
+    }
+
+    .navbar .btn:hover {
+      background: #444;
+    }
+
+     /* Hero Section  */
+
+     .introduction{
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+     }
+    .intro-img{
+        border-radius: 50%;
+        height: 100px;
+        width: 100px;
+
+    }
+    .intro-head{
+        color: #000000;
+        font-size: 36px;
+        font-family: Arial, sans-serif;
+    }
+    .intro-text{
+        color: #5A5A5A;
+        font-size: 15px;
+        font-family: Arial, Helvetica, sans-serif;
+
+    }
+    .button-temp{
+        background: #191919;
+        padding: 14px 24px;
+        color: #FFFFFF;
+        font-size: 15px;
+        font-family: Arial, Helvetica, sans-serif;
+        border: none;
+        border-radius: 10px;
+    }
+    .intro-but{
+        background: #E1F9DC;
+        padding: 14px 24px;
+        color: #178D00;
+        font-size: 15px;
+        border: none;
+        border-radius: 20px;
+    }
+    .buttons{
+        display: flex;
+        gap: 15px;
+    }
+    
+
+
+
+
+    /* About section  */
+
+
+
+    .about{
+        display: flex;
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .about5{
+        color: #000000;
+        font-size: 30px ;
+        font-family: Arial, Helvetica, sans-serif;
+    }
+
+    .About1, .About2{
+        color: #5A5A5A;
+        font-size: 14px;
+        font-weight: 200;
+        font-family: Arial, Helvetica, sans-serif;
+    }
+
+    .polaroid-container {
+      position: relative;
+      width: 400px;
+      height: 300px;
+    }
+
+    .polaroid {
+      position: absolute;
+      width: 200px;
+      padding: 10px 10px 30px 10px;
+      background: white;
+      box-shadow: 0 8px 16px rgba(0,0,0,0.2);
+      border: 1px solid #ddd;
+      text-align: center;
+      font-size: 14px;
+      transform: rotate(-5deg);
+      transition: transform 0.3s ease;
+      height: 200px;
+    }
+
+    .polaroid img {
+      width: 100%;
+      display: block;
+      height: 100%;
+    }
+
+    .polaroid:nth-child(2) {
+      left: 120px;
+      top: 40px;
+      transform: rotate(8deg);
+    }
+
+    .polaroid:hover {
+      transform: scale(1.05) rotate(0);
+      z-index: 10;
+    }
+     
+    /*  up to  */
+
+    .up-to{
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .up-to-head{
+        color: #000000;
+        font-size: 30px;
+        font-family: Arial, Helvetica, sans-serif;
+    }
+
+    .landing-con{
+        
+        padding: 16px 16px 32px;
+        background: #FFF;
+       border-radius: 10px;
+       box-shadow: 1px 1px 2px 2px gray;
+       display: flex;
+       flex-direction: column;
+       gap: 15px;
+    }
+    .landing-head{
+        color: #000000;
+        font-size: 25px;
+        font-family: Arial, Helvetica, sans-serif;
+    }
+
+
+    .landing-para{
+        color: #5A5A5A;
+        font-size: 15px;
+        font-family: Arial, Helvetica, sans-serif;
+    }
+
+    .view-button{
+        background: #F2F2F2;
+        padding: 14px 24px ;
+        color: #000000;
+        font-size: 15px;
+        font-family: Arial, Helvetica, sans-serif;
+        border: none;
+        border-radius: 7px;
+    }
+    .design{
+        
+        padding: 16px 16px 32px;
+        background: #FFF;
+       border-radius: 10px;
+       box-shadow: 1px 1px 2px 2px gray;
+       display: flex;
+       flex-direction: column;
+       gap: 15px;
+    }
+    .dream-head{
+        color: #000000;
+        font-size: 25px;
+        font-family: Arial, Helvetica, sans-serif;
+    }
+
+
+    .dream-para{
+        color: #5A5A5A;
+        font-size: 15px;
+        font-family: Arial, Helvetica, sans-serif;
+    }
+
+    .pro-button{
+        background: #F2F2F2;
+        padding: 14px 24px ;
+        color: #000000;
+        font-size: 15px;
+        font-family: Arial, Helvetica, sans-serif;
+        border: none;
+        border-radius: 7px;
+    }
+     
+    /*  work experience  */
+
+    .experience{
+        display: flex;
+        gap: 20px;
+        flex-direction: column;
+    }
+     .experience-head{
+        
+        color: #000000;
+        font-size: 25px;
+        font-family: Arial, Helvetica, sans-serif;
+
+     }
+     .small-a{
+        color: #B3B3B3;
+        font-size: 15px;
+        font-family: Arial, Helvetica, sans-serif;
+     }
+
+     .aura{
+        background: #E2EDFF;
+        padding: 8px 10px;
+        color: #0C5BD3;
+        font-size: 16px;
+        font-family: Arial, Helvetica, sans-serif;
+        border: none;
+        border-radius: 7px;
+     }
+     .para-a{
+        color: #5A5A5A;
+        font-size: 15px;
+        font-family: Arial, Helvetica, sans-serif;
+     }
+     .small-b{
+        color: #B3B3B3;
+        font-size: 15px;
+        font-family: Arial, Helvetica, sans-serif;
+     }
+
+     .para-b{
+        color: #5A5A5A;
+        font-size: 15px;
+        font-family: Arial, Helvetica, sans-serif;
+     }
+
+     .apple{
+        background: #EFEFEF;
+        padding: 8px 10px;
+        color: #000000;
+        font-size: 16px;
+        font-family: Arial, Helvetica, sans-serif;
+        border: none;
+        border-radius: 7px;
+     }
+     i{
+        font-size: 17px;
+     }
+     .small-c{
+        color: #B3B3B3;
+        font-size: 15px;
+        font-family: Arial, Helvetica, sans-serif;
+     }
+     .para-c{
+        color: #5A5A5A;
+        font-size: 15px;
+        font-family: Arial, Helvetica, sans-serif;
+     }
+
+     .shopify{
+        background: #EEFFE2;
+        padding: 8px 10px;
+        color: #5F8E3E;
+        font-size: 16px;
+        font-family: Arial, Helvetica, sans-serif;
+        border: none;
+        border-radius: 7px;
+     }
+
+
+     
+    /*  help  */
+     .how-to{
+      font-size: 30px;
+      font-family: Arial, Helvetica, sans-serif;
+      text-align: center;
+     }
+     .subtitle{
+      text-align: center;
+     }
+
+header {
+      margin: 20px;
+    }
+
+    nav {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 15px;
+      margin-bottom: 20px;
+    }
+
+    nav button {
+      padding: 10px 20px;
+      border: none;
+      border-radius: 10px;
+      background: black;
+      color: white;
+      font-size: 14px;
+      cursor: pointer;
+    }
+
+    h2 {
+      font-size: 28px;
+      margin-bottom: 10px;
+    }
+
+    p.subtitle {
+      font-size: 16px;
+      color: #777;
+      margin-bottom: 40px;
+    }
+
+    .services {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 20px;
+      max-width: 900px;
+      margin: 0 auto;
+      padding: 20px;
+    }
+
+    .card {
+      background: #f9f9f9;
+      border-radius: 15px;
+      padding: 20px;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+      transition: transform 0.2s ease;
+      cursor: pointer;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+    }
+
+    .card img {
+      width: 80px;
+      margin-bottom: 15px;
+    }
+
+    .card h3 {
+      margin: 0;
+      font-size: 18px;
+    }
+     
+    /*  get in touch  */
+      .in-touch{
+        color: #000000;
+        font: 20px;
+        font-family: Arial, Helvetica, sans-serif;
+        
+      }
+      .paralle{
+        color: #5A5A5A;
+        font-size: 14px;
+        font-family: Arial, Helvetica, sans-serif;
+      }
+
+      input{
+        padding: 12px;
+        color: #000000;
+        background: #EFEFEF;
+        border: none;
+        border-radius: 7px;
+
+      }
+      .message{
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+      }
+      .message1{
+        height: 90px;
+        position: relative;
+        top: 4px;
+      }
+
+      .get-in{
+        display: flex;
+        flex-direction: column;
+        gap: 15px;
+      }
+      .submit{
+        background: #191919;
+        color: #FFF;
+        border-radius: 20px;
+      }
+
+    /* footer */
+      .footer1{
+        font-size: 16px;
+        font-family: Arial, Helvetica, sans-serif;
+        color: #5A5A5A;
+
+      }
+      .foo a{
+        color: #000000;
+        padding: 20px;
+        
+      }
+
+      .foot{
+        display: flex;
+        gap: 30px;
+        flex-direction: column;
+      }
+
+      
+
+
+
+
+
